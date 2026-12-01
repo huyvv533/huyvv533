@@ -2,7 +2,7 @@
 
 **Systems & TypeScript Engineer** — Building zero-dependency developer tooling, EDA/PCB geometric analyzers, AI agent security auditors, and local-first browser extensions.
 
-🌐 **Portfolio & Live Demos:** [huyvv533.github.io](https://huyvv533.github.io) · ✍️ **Engineering Notes:** [dev.to/huyvv533](https://dev.to/huyvv533) · [vuvanhuy.substack.com](https://vuvanhuy.substack.com) · 𝕏 [@kraltime58](https://x.com/kraltime58)
+🌐 **Portfolio & Live Demos:** [huyvv533.github.io](https://huyvv533.github.io) · ✍️ **Engineering Notes:** [dev.to/huyvv533](https://dev.to/huyvv533) · [vuvanhuy.substack.com](https://vuvanhuy.substack.com) · ▶️ [YouTube (@huyvv533)](https://www.youtube.com/@huyvv533)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Skyward Nine: Booth Blitz](https://github.com/huyvv533/skyward-nine)** ([Play 60/120Hz Web Build](https://huyvv533.github.io/skyward-nine/)) — Deterministic Mulberry32-seeded esports combine & 1v1 arena with swept collision physics and procedural Web Audio synthesis.
 - **[BinWise Orbit](https://github.com/huyvv533/binwise-orbit)** ([Live Auditor](https://huyvv533.github.io/binwise-orbit/)) — EPA WARM v16 packaging decomposer, pantry rescue planner, and MRF bale contamination calculator.
 - **[HyperCard Lazarus](https://github.com/huyvv533/hypercard-lazarus)** ([Live Stack Runtime](https://huyvv533.github.io/hypercard-lazarus/)) — Browser-native HyperCard & HyperTalk interpreter verified with `300+` `fast-check` property-based invariants.
-- **[Prism Pulse](https://github.com/huyvv533/prism-pulse)** ([Play on Reddit](https://www.reddit.com/r/PrismPulseGame/comments/1y72mjf/prism_pulse_331_20261127_can_you_hit_par_8/)) — Daily deterministic `5×5` optical beam-splitting & chromatic fusion puzzle on Reddit Devvit Web.
+- **[Prism Pulse](https://github.com/huyvv533/prism-pulse)** ([Reddit App Directory](https://developers.reddit.com/apps/prism-pulse-daily)) — Daily deterministic `5×5` optical beam-splitting & chromatic fusion puzzle on Reddit Devvit Web.
 
 ---
 
