@@ -10,6 +10,7 @@
 
 | Project | Architecture & Focus | Try in Browser |
 | :--- | :--- | :--- |
+| **[actions-aegis](https://github.com/huyvv533/actions-aegis)** | Zero-dependency GitHub Actions supply-chain security compiler, multi-hop `${{ }}` taint-flow analyzer (`AEGIS-001`–`AEGIS-014`), lossless auto-hardening codemod engine, DAG cost estimator & OASIS SARIF `2.1.0` reporter. | [Live Security Studio ↗](https://huyvv533.github.io/actions-aegis/) |
 | **[mcp-token-xray](https://github.com/huyvv533/mcp-token-xray)** | AI Agent MCP context-token profiler, tool-poisoning & invisible Unicode smuggling firewall (`MCP-001`–`MCP-005`), cross-server shadowing detector, and lossless JSON Schema slimmer. | [Live Auditor ↗](https://huyvv533.github.io/mcp-token-xray/) |
 | **[gerber-xray-diff](https://github.com/huyvv533/gerber-xray-diff)** | RS-274X Extended PCB Gerber parser, micron-precision geometric diff engine, and interactive X-Ray SVG overlay renderer (CLI + TypeScript SDK + Web). | [Live X-Ray Viewer ↗](https://huyvv533.github.io/gerber-xray-diff/) |
 | **[envshield](https://github.com/huyvv533/envshield)** | Local-first `.env` & config secret scanner, Shannon entropy analyzer, OASIS SARIF `2.1.0` CI exporter, and safe `.env.example` generator. | [Live Scanner ↗](https://huyvv533.github.io/envshield/) |
