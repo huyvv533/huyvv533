@@ -1,15 +1,17 @@
 # Huy Vu (`huyvv533`)
 
-**Systems & TypeScript Engineer** — Building zero-dependency developer tooling, EDA/PCB geometric analyzers, AI agent security auditors, embedded diagnostic workbenches, and local-first browser extensions.
+**Systems & TypeScript Engineer** — Building multi-agent verification control planes, zero-dependency developer & security tooling, QNX 8.0 microkernel verifiers, EDA/PCB geometric analyzers, and local-first browser extensions.
 
-🌐 **Portfolio & 14 Live Demos:** [huyvv533.github.io](https://huyvv533.github.io) · ✍️ **Engineering Notes:** [dev.to/huyvv533](https://dev.to/huyvv533) · [vuvanhuy.substack.com](https://vuvanhuy.substack.com) · ▶️ [YouTube (@huyvv533)](https://www.youtube.com/@huyvv533)
+🌐 **Portfolio & 16 Live Projects:** [huyvv533.github.io](https://huyvv533.github.io) · ✍️ **Engineering Notes:** [dev.to/huyvv533](https://dev.to/huyvv533) · [vuvanhuy.substack.com](https://vuvanhuy.substack.com) · ▶️ [YouTube (@huyvv533)](https://www.youtube.com/@huyvv533)
 
 ---
 
-### Flagship Zero-Dependency Open-Source Tooling (MIT · `v1.1.0`)
+### Flagship Systems, Verification & Open-Source Tooling (`MIT` / `Apache-2.0`)
 
-| Project | Architecture & Focus | Try in Browser |
+| Project | Architecture & Focus | Live Studio / Release |
 | :--- | :--- | :--- |
+| **[NexaForge](https://github.com/huyvv533/NexaForge)** | Local-first multi-agent orchestration platform (*"Kubernetes for AI Coding Agents"*) separating an 8-gate deterministic verifier, 13-state `node:sqlite` WAL + FTS5 DAG scheduler, and isolated Git worktree landing from untrusted coding CLIs (`29` workspace packages + `14`-view Forge Studio). | [Release `v0.1.0` ↗](https://github.com/huyvv533/NexaForge/releases/tag/v0.1.0) |
+| **[qnx-pulseforge](https://github.com/huyvv533/qnx-pulseforge)** | Deterministic QNX SDP 8.0 microkernel IPC `MsgSend()` deadlock cycle verifier, priority-inheritance auditor, `secpol` least-privilege capability compiler, and `mkifs` `.build` boot-race inspector (`qcc` x86_64/ARM64 + OASIS SARIF `2.1.0`). | [Live Studio ↗](https://huyvv533.github.io/qnx-pulseforge/) · [Codelab ↗](https://huyvv533.github.io/qnx-pulseforge/codelab.html) |
 | **[actions-aegis](https://github.com/huyvv533/actions-aegis)** | Zero-dependency GitHub Actions supply-chain security compiler, multi-hop `${{ }}` taint-flow analyzer (`AEGIS-001`–`AEGIS-016`), container digest & `github-script` checks, lossless auto-hardening codemod engine & OASIS SARIF `2.1.0` reporter. | [Live Security Studio ↗](https://huyvv533.github.io/actions-aegis/) |
 | **[mcp-token-xray](https://github.com/huyvv533/mcp-token-xray)** | AI Agent MCP context-token profiler, tool-poisoning & Unicode smuggling firewall (`MCP-001`–`MCP-007`), OASIS SARIF `2.1.0` exporter, cross-server shadowing detector, and lossless JSON Schema slimmer. | [Live Auditor ↗](https://huyvv533.github.io/mcp-token-xray/) |
 | **[gerber-xray-diff](https://github.com/huyvv533/gerber-xray-diff)** | RS-274X Extended PCB Gerber parser (flashes, polygon pads, `G02`/`G03` arcs, copper pours), micron-precision geometric diff engine, layer manufacturing metrics & X-Ray SVG viewer. | [Live X-Ray Viewer ↗](https://huyvv533.github.io/gerber-xray-diff/) |
@@ -39,6 +41,6 @@
 
 ### Core Stack & Verification Discipline
 
-- **Languages & Runtimes:** TypeScript (strict ESM), Go, Python, Node.js, HTML5 Canvas / SVG, Web Audio API
-- **Domains:** EDA / Gerber / SPICE geometry & netlist analysis, static security scanners (`SARIF 2.1.0`), Manifest V3 extensions, embedded UART diagnostics, Stellar / Soroban developer tooling
-- **Engineering Practice:** Test-Driven Development (Vitest, Node test runner, `fast-check` PBT, Go `-race`), zero unnecessary runtime dependencies, deterministic state machines
+- **Languages & Runtimes:** TypeScript (strict ESM), C11 (`qcc` QNX SDP 8.0), Go, Python, Node.js (`node:sqlite` WAL/FTS5), HTML5 Canvas / SVG, Web Audio API
+- **Domains:** Multi-agent orchestration & deterministic verification, QNX 8.0 microkernel IPC & `secpol`, EDA / Gerber / SPICE geometry & netlist analysis, static security scanners (`SARIF 2.1.0`), Manifest V3 extensions, embedded UART diagnostics, Stellar / Soroban tooling
+- **Engineering Practice:** Test-Driven Development (Vitest, Node test runner, `fast-check` PBT, Playwright E2E, Go `-race`), zero unnecessary runtime dependencies, deterministic state machines
